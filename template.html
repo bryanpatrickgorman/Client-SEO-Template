@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO: Page Title (60 chars max) ─────────────────────────
+       Format: Primary Keyword + Location | Business Name
+       Example: "Plumbing Services in Sarasota, FL | Acme Plumbing"
+  -->
+  <title>Page Title | Client Business Name</title>
+
+  <!-- ── SEO: Meta Description (150–160 chars) ──────────────────
+       Summarize the page. Include location + primary service.
+  -->
+  <meta name="description" content="Page description goes here. Include the primary service, location, and a call to action. Keep under 160 characters." />
+
+  <!-- ── SEO: Canonical URL ─────────────────────────────────────
+       Full URL of this page. Prevents duplicate content issues.
+  -->
+  <link rel="canonical" href="https://clientdomain.com/page-slug" />
+
+  <!-- ── SEO: Open Graph (social sharing previews) ──────────────
+       og:image should be 1200×630px, hosted on the client's domain.
+  -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://clientdomain.com/page-slug" />
+  <meta property="og:title" content="Page Title | Client Business Name" />
+  <meta property="og:description" content="Page description goes here. Include the primary service, location, and a call to action." />
+  <meta property="og:image" content="https://clientdomain.com/assets/og-image.png" />
+
+  <!-- ── SEO: LocalBusiness Schema ──────────────────────────────
+       Tells Google who the business is, where they are, and what they do.
+       Use a more specific @type if applicable:
+         MarketingAgency, Plumber, Restaurant, LegalService, etc.
+       Full list: https://schema.org/LocalBusiness
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Client Business Name",
+    "url": "https://clientdomain.com",
+    "logo": "https://clientdomain.com/assets/logo.png",
+    "image": "https://clientdomain.com/assets/og-image.png",
+    "description": "One or two sentence description of what the business does and who they serve.",
+    "telephone": "+1XXXXXXXXXX",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main St",
+      "addressLocality": "City",
+      "addressRegion": "FL",
+      "postalCode": "XXXXX",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      "City, FL",
+      "Nearby City, FL"
+    ],
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- ── Fonts (replace or remove as needed) ────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@700;800&family=Ubuntu:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Ubuntu', sans-serif;
+      color: #333333;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Header / Nav ────────────────────────────────────────── -->
+  <header>
+    <nav class="container">
+      <!-- Logo: always include descriptive alt text -->
+      <a href="/">
+        <img src="/assets/logo.png" alt="Client Business Name logo" width="160" height="40" />
+      </a>
+      <!-- Nav links -->
+    </nav>
+  </header>
+
+  <!-- ── Main Content ────────────────────────────────────────── -->
+  <main>
+
+    <!-- Hero Section -->
+    <section>
+      <div class="container">
+        <!--
+          H1 tips:
+          - One per page, always
+          - Include primary keyword + location where natural
+          - Example: "Expert Roof Repair in Sarasota, FL"
+        -->
+        <h1>Primary Keyword + Location</h1>
+        <p>Supporting subheadline or description.</p>
+        <a href="#contact">Call to Action</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section>
+      <div class="container">
+        <!-- H2s should use secondary keywords -->
+        <h2>Services</h2>
+        <!-- H3s for individual service items -->
+      </div>
+    </section>
+
+    <!-- About / Trust Section -->
+    <section>
+      <div class="container">
+        <h2>About</h2>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact">
+      <div class="container">
+        <h2>Get in Touch</h2>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ──────────────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <!-- Include NAP (Name, Address, Phone) in footer for local SEO -->
+      <p>Client Business Name</p>
+      <p>City, FL</p>
+      <p><a href="tel:+1XXXXXXXXXX">(XXX) XXX-XXXX</a></p>
+      <p>Website by <a href="https://emdashdigital.com">EmDash Digital</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
